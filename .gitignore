@@ -1,0 +1,22 @@
+[Libraries]
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Visual Studio / MonoDevelop
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+
+# Unity Cache
+UserSettings/
